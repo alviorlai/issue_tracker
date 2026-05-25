@@ -1,0 +1,32 @@
+id: questions
+name: Questions
+description: Lightweight process for customer or internal questions.
+default_owner_team: Service
+default_priority: Low
+
+steps:
+  - id: understand_question
+    title: Understand question
+    description: Confirm what is being asked and what answer format is needed.
+    required: true
+    owner_team: Service
+  - id: identify_owner
+    title: Identify owner
+    description: Assign the team or person who can answer accurately.
+    required: true
+    owner_team: Service
+  - id: prepare_answer
+    title: Prepare answer
+    description: Draft the response with supporting facts or attachments.
+    required: true
+    owner_team: Assigned owner
+  - id: review_if_needed
+    title: Review if needed
+    description: Get legal, technical, or management review if the answer creates risk.
+    required: false
+    owner_team: Cross-functional
+  - id: send_answer
+    title: Send answer
+    description: Send the answer and record any follow-up.
+    required: true
+    owner_team: Service

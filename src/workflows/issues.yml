@@ -1,0 +1,42 @@
+id: issues
+name: Issue Handling
+description: Process for problems, escalations, incidents, or blocking issues.
+default_owner_team: Service
+default_priority: High
+
+steps:
+  - id: log_issue
+    title: Log issue
+    description: Capture impact, affected site, urgency, customer expectation, and evidence.
+    required: true
+    owner_team: Service
+  - id: triage_impact
+    title: Triage impact
+    description: Confirm severity, business impact, and immediate containment needs.
+    required: true
+    owner_team: Service
+  - id: assign_resolution_owner
+    title: Assign resolution owner
+    description: Assign owner and supporting teams for investigation and response.
+    required: true
+    owner_team: Management
+  - id: investigate
+    title: Investigate
+    description: Review logs, history, configuration, product details, and related records.
+    required: true
+    owner_team: Assigned owner
+  - id: propose_action
+    title: Propose action
+    description: Define corrective action, workaround, replacement, or customer response.
+    required: true
+    owner_team: Assigned owner
+  - id: verify_resolution
+    title: Verify resolution
+    description: Confirm issue is resolved or next action is accepted by the requester.
+    required: true
+    owner_team: Service
+  - id: close_issue
+    title: Close issue
+    description: Save root cause, action taken, and final communication.
+    required: true
+    owner_team: Service

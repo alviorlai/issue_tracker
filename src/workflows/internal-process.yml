@@ -1,0 +1,37 @@
+id: internal-process
+name: Internal Process
+description: Process for internal requests, approvals, SOP updates, or coordination topics.
+default_owner_team: Operations
+default_priority: Medium
+
+steps:
+  - id: define_request
+    title: Define request
+    description: Confirm requested change, reason, owner, deadline, and affected teams.
+    required: true
+    owner_team: Requester
+  - id: assess_impact
+    title: Assess impact
+    description: Identify policy, operational, finance, legal, or system impact.
+    required: true
+    owner_team: Operations
+  - id: collect_feedback
+    title: Collect feedback
+    description: Gather feedback from affected stakeholders.
+    required: true
+    owner_team: Cross-functional
+  - id: approve_change
+    title: Approve change
+    description: Get approval from required manager or process owner.
+    required: true
+    owner_team: Management
+  - id: update_process
+    title: Update process
+    description: Update SOP, checklist, template, or operating instruction.
+    required: true
+    owner_team: Operations
+  - id: communicate_change
+    title: Communicate change
+    description: Notify affected users and save the final record.
+    required: true
+    owner_team: Operations

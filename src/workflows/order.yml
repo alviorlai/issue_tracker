@@ -1,0 +1,37 @@
+id: order
+name: Order Related
+description: Process for order status, ETA, PO, shipment, or delivery questions.
+default_owner_team: Operations
+default_priority: Medium
+
+steps:
+  - id: receive_order_question
+    title: Receive order question
+    description: Confirm PO, customer, site, requested delivery date, and item list.
+    required: true
+    owner_team: Sales
+  - id: verify_order_record
+    title: Verify order record
+    description: Check order entry, payment status, allocation, and shipment plan.
+    required: true
+    owner_team: Operations
+  - id: confirm_inventory
+    title: Confirm inventory
+    description: Confirm stock, production status, or backorder status.
+    required: true
+    owner_team: Supply Chain
+  - id: confirm_eta
+    title: Confirm ETA
+    description: Confirm realistic delivery date and any split-shipment options.
+    required: true
+    owner_team: Logistics
+  - id: respond_customer
+    title: Respond to customer
+    description: Send order status, ETA, open risks, and next update timing.
+    required: true
+    owner_team: Sales
+  - id: close_order_topic
+    title: Close order topic
+    description: Save customer response and close when no further follow-up is needed.
+    required: true
+    owner_team: Sales

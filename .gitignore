@@ -1,0 +1,23 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+backend/.venv311/
+backend/app/__pycache__/
+backend/tests/__pycache__/
+
+# Excel data and backups
+backend/data/*.xlsx
+backend/backups/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local/editor
+.env
+.env.*
+.idea/
+.vscode/

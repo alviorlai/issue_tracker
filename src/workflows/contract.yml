@@ -1,0 +1,60 @@
+id: contract
+name: Contract Request
+description: Process for contract-related requests
+default_owner_team: Legal
+default_priority: Medium
+steps:
+- id: receive_request
+  title: Receive request
+  description: Confirm request source, requester, and requested deadline.
+  required: true
+  owner_team: Service
+- id: create_oa
+  title: Create OA request
+  description: Submit the contract request into OA system.
+  required: true
+  owner_team: Requester
+- id: notify_legal_team
+  title: Notify all legal team members
+  description: Send notification to legal team with contract background and deadline.
+  required: true
+  owner_team: Legal
+- id: notify_related_departments
+  title: Notify related departments
+  description: Notify sales, finance, service, firmware, hardware, or other impacted
+    teams.
+  required: true
+  owner_team: Service
+- id: collect_contract_materials
+  title: Collect contract materials
+  description: Collect NDA, purchase order, statement of work, quotation, or customer
+    requirements.
+  required: true
+  owner_team: Requester
+- id: legal_review
+  title: Legal review
+  description: Legal team reviews terms, risk, obligations, penalty, warranty, liability,
+    and approval path.
+  required: true
+  owner_team: Legal
+- id: internal_alignment
+  title: Internal alignment
+  description: Confirm business, technical, finance, and delivery feasibility with
+    related departments.
+  required: true
+  owner_team: Cross-functional
+- id: approval
+  title: Approval
+  description: Get approval from required approvers.
+  required: true
+  owner_team: Management
+- id: response_to_requester
+  title: Response to requester
+  description: Send approved contract status or required revision back to requester.
+  required: true
+  owner_team: Service
+- id: close_request
+  title: Close request
+  description: Save final document, approval record, and close the issue.
+  required: true
+  owner_team: Service

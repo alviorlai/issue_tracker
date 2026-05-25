@@ -1,0 +1,37 @@
+id: business-development
+name: Business Development
+description: Process for new opportunity, partner, pricing, or market development topics.
+default_owner_team: Sales
+default_priority: Medium
+
+steps:
+  - id: qualify_request
+    title: Qualify request
+    description: Confirm opportunity, customer, site, timeline, decision maker, and business value.
+    required: true
+    owner_team: Sales
+  - id: collect_requirements
+    title: Collect requirements
+    description: Gather commercial, technical, delivery, and compliance requirements.
+    required: true
+    owner_team: Sales
+  - id: internal_alignment
+    title: Internal alignment
+    description: Align sales, product, engineering, service, finance, and legal as needed.
+    required: true
+    owner_team: Cross-functional
+  - id: prepare_response
+    title: Prepare response
+    description: Prepare pricing, proposal, capability statement, or next-meeting plan.
+    required: true
+    owner_team: Sales
+  - id: management_review
+    title: Management review
+    description: Review pricing, risk, commitment, and approval needs.
+    required: true
+    owner_team: Management
+  - id: send_response
+    title: Send response
+    description: Send agreed response and record follow-up date.
+    required: true
+    owner_team: Sales

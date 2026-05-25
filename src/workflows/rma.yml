@@ -1,0 +1,42 @@
+id: rma
+name: RMA Request
+description: Process for warranty, return, replacement, or repair requests.
+default_owner_team: Service
+default_priority: Medium
+
+steps:
+  - id: receive_rma_request
+    title: Receive RMA request
+    description: Confirm requester, product model, serial number, site, and failure description.
+    required: true
+    owner_team: Service
+  - id: collect_evidence
+    title: Collect evidence
+    description: Request photos, logs, installation details, error codes, and operating conditions.
+    required: true
+    owner_team: Customer
+  - id: warranty_check
+    title: Check warranty
+    description: Verify warranty status, purchase record, and applicable policy.
+    required: true
+    owner_team: Service
+  - id: technical_review
+    title: Technical review
+    description: Confirm likely root cause and whether replacement, repair, or rejection is appropriate.
+    required: true
+    owner_team: Engineering
+  - id: approve_resolution
+    title: Approve resolution
+    description: Get internal approval for replacement, credit, repair, or rejection.
+    required: true
+    owner_team: Management
+  - id: arrange_logistics
+    title: Arrange logistics
+    description: Coordinate shipping, return label, replacement dispatch, or repair center instructions.
+    required: true
+    owner_team: Operations
+  - id: close_rma
+    title: Close RMA
+    description: Save final decision, tracking number, and customer communication.
+    required: true
+    owner_team: Service

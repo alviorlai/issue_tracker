@@ -1,0 +1,42 @@
+id: project-development
+name: Project Development
+description: Process for technical or delivery work tied to an active project.
+default_owner_team: Project
+default_priority: Medium
+
+steps:
+  - id: define_scope
+    title: Define scope
+    description: Confirm site, stakeholder, requirement, due date, and expected deliverable.
+    required: true
+    owner_team: Project
+  - id: assign_owner
+    title: Assign owner
+    description: Assign responsible owner and supporting teams.
+    required: true
+    owner_team: Management
+  - id: technical_assessment
+    title: Technical assessment
+    description: Review technical feasibility, risks, dependencies, and required information.
+    required: true
+    owner_team: Engineering
+  - id: execute_work
+    title: Execute work
+    description: Complete project action, analysis, document, configuration, or field support.
+    required: true
+    owner_team: Assigned owner
+  - id: internal_review
+    title: Internal review
+    description: Review result with relevant internal stakeholders before customer response.
+    required: true
+    owner_team: Cross-functional
+  - id: send_update
+    title: Send update
+    description: Send customer or internal update with status, result, and next step.
+    required: true
+    owner_team: Project
+  - id: close_project_topic
+    title: Close topic
+    description: Save final record and close when project action is complete.
+    required: true
+    owner_team: Project
